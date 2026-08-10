@@ -1,0 +1,16 @@
+{
+  "name": "joker-pay",
+  "version": "1.0.0",
+  "description": "وكالة اسـJokerـلام - Joker Pay Recharge App",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "npx http-server -p 3000",
+    "build": "echo 'No build step required for vanilla JS project'",
+    "lint": "echo 'No linter configured'"
+  },
+  "dependencies": {
+    "@vercel/speed-insights": "^1.0.14"
+  },
+  "devDependencies": {}
+}
